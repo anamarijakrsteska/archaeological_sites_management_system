@@ -1,5 +1,5 @@
 # Archaeological Sites Management System
-A full-stack web application for managing archaeological sites, developed with Spring Boot and Maven. The application follows a layered architecture (Controller–Service–Repository) and provides secure CRUD operations, dynamic filtering, pagination, and role-based access control.
+A full-stack web application for managing archaeological sites, developed with Spring Boot and Maven. The application follows the MVC pattern with a layered architecture (Controller–Service–Repository) and provides secure CRUD operations, dynamic filtering, pagination, and role-based access control.
 
 ## Features
 * CRUD operations (Create, Read, Update, and Delete) for archaeological sites
@@ -16,11 +16,10 @@ A full-stack web application for managing archaeological sites, developed with S
 * Server-side rendered web interface using Thymeleaf
 
 ## Technologies
-
 * Backend: Java, Spring Boot, Spring Data JPA, Spring Security
 * Frontend: HTML, Thymeleaf
 * Build Tool: Maven
-* Database & Persistence: JPA Specifications
+* Querying: JPA Specifications
 * Security: Authentication and Authorization
 
 
