@@ -36,14 +36,3 @@ A full-stack web application for managing archaeological sites, developed with S
 3. Select **File → Open** and choose the project's **`pom.xml`** file.
 4. Run the Spring Boot application.
 5. Open your browser and navigate to: http://localhost:8080
-
-## Learning Outcomes
-This project demonstrates practical experience with:
-* Spring Boot application development
-* Layered software architecture
-* CRUD operations
-* Spring Security
-* Dynamic querying using JPA Specifications
-* Pagination
-* Thymeleaf server-side rendering
-* MVC design pattern
